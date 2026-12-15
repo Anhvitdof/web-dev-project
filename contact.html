@@ -6,6 +6,44 @@
   <meta name="description" content="Contact NetSetup Guide with questions or suggestions about PC setup and home network optimization.">
   <title>Contact - NetSetup Guide</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .contact-card {
+      max-width: 720px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border: 1px solid #d4d4d4;
+      border-radius: 16px;
+      padding: 36px 32px;
+    }
+    .contact-field {
+      margin-bottom: 20px;
+    }
+    .contact-field label {
+      display: block;
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 8px;
+      color: #111111;
+    }
+    .contact-field input,
+    .contact-field textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 13px 15px;
+      font-size: 16px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #111111;
+      background-color: #fafafa;
+      border: 1px solid #999999;
+      border-radius: 8px;
+    }
+    .contact-field input:focus,
+    .contact-field textarea:focus {
+      outline: none;
+      border-color: #0d0d0d;
+      background-color: #ffffff;
+    }
+  </style>
 </head>
 <body>
 
@@ -32,25 +70,25 @@
 
     <section class="section-gray">
       <div class="section-inner">
-        <div class="subpage-box">
-          <h2 class="section-title">Ask a Setup Question</h2>
+        <h2 class="section-title">Ask a Setup Question</h2>
 
+        <div class="contact-card">
           <form id="contactForm" novalidate>
-            <div class="form-group">
-              <label for="fullName">Full Name:</label>
-              <input type="text" id="fullName" name="fullName">
+            <div class="contact-field">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name">
               <span class="error-msg" id="nameError"></span>
             </div>
 
-            <div class="form-group">
-              <label for="emailAddress">Email Address:</label>
-              <input type="email" id="emailAddress" name="emailAddress">
+            <div class="contact-field">
+              <label for="emailAddress">Email Address</label>
+              <input type="email" id="emailAddress" name="emailAddress" placeholder="you@example.com">
               <span class="error-msg" id="emailError"></span>
             </div>
 
-            <div class="form-group">
-              <label for="messageText">Message:</label>
-              <textarea id="messageText" name="messageText" rows="4"></textarea>
+            <div class="contact-field">
+              <label for="messageText">Message</label>
+              <textarea id="messageText" name="messageText" rows="5" placeholder="Describe your router, Ethernet cable, or PC setup question..."></textarea>
               <span class="error-msg" id="messageError"></span>
             </div>
 
