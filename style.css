@@ -12,7 +12,7 @@ body {
   background-color: #ffffff;
 }
 
-/* Header matching wireframe */
+/* Header with real logo image + text */
 header {
   max-width: 1100px;
   margin: 0 auto;
@@ -24,12 +24,21 @@ header {
 }
 
 .logo {
-  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
   font-weight: bold;
   color: #111111;
   text-decoration: none;
   text-transform: uppercase;
   letter-spacing: 0.5px;
+}
+
+.logo img {
+  width: 38px;
+  height: 38px;
+  display: block;
 }
 
 nav ul {
@@ -81,16 +90,16 @@ nav a.nav-pill:hover {
   text-decoration: none;
 }
 
-/* Main Banner (White section, centered big title) */
+/* Main Banner (White section, centered big title + CTA) */
 .main-banner {
   text-align: center;
-  padding: 70px 20px 90px 20px;
+  padding: 65px 20px 80px 20px;
   max-width: 900px;
   margin: 0 auto;
 }
 
 .main-banner h1 {
-  font-size: 48px;
+  font-size: 46px;
   font-weight: bold;
   color: #0d0d0d;
   margin-bottom: 15px;
@@ -100,7 +109,30 @@ nav a.nav-pill:hover {
   font-size: 18px;
   color: #222222;
   max-width: 650px;
-  margin: 0 auto;
+  margin: 0 auto 28px auto;
+}
+
+/* Reusable Call-to-Action button (works on both <button> and <a>) */
+.btn-dark {
+  display: inline-block;
+  background-color: #0d0d0d;
+  color: #ffffff;
+  padding: 13px 28px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-dark:hover {
+  background-color: #333333;
+}
+
+.cta-center {
+  text-align: center;
+  margin-top: 32px;
 }
 
 /* Section 1: Light gray full-width band */
@@ -135,36 +167,36 @@ nav a.nav-pill:hover {
   flex: 1 1 260px;
 }
 
-/* Rounded image placeholders matching wireframe */
+/* Rounded image containers */
 .img-box {
   width: 100%;
   height: 220px;
-  background-color: #c7ced6;
-  border-radius: 32px;
+  background-color: #dde3ea;
+  border-radius: 28px;
   margin-bottom: 18px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #444444;
-  font-size: 14px;
   overflow: hidden;
+  border: 1px solid #c7ced6;
 }
 
 .img-box img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
 }
 
 .col-card h3 {
-  font-size: 18px;
+  font-size: 19px;
   font-weight: bold;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .col-card p {
   font-size: 15px;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 /* Section 2: White background, 2-column split */
@@ -177,13 +209,13 @@ nav a.nav-pill:hover {
   display: flex;
   align-items: flex-start;
   gap: 35px;
-  max-width: 820px;
+  max-width: 840px;
   margin: 0 auto;
   flex-wrap: wrap;
 }
 
 .two-col-left {
-  flex: 0 0 240px;
+  flex: 0 0 250px;
 }
 
 .two-col-left .img-box {
@@ -193,21 +225,22 @@ nav a.nav-pill:hover {
 
 .two-col-right {
   flex: 1 1 320px;
-  padding-top: 8px;
+  padding-top: 6px;
 }
 
 .two-col-right p {
   font-size: 17px;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .two-col-right ul {
   margin-left: 22px;
+  margin-bottom: 22px;
 }
 
 .two-col-right li {
   font-size: 16px;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 /* Standard content container for subpages */
@@ -234,6 +267,26 @@ th {
   color: #ffffff;
 }
 
+/* Resource list cards */
+.resource-list {
+  list-style: none;
+  margin: 20px 0;
+}
+
+.resource-list li {
+  background-color: #f6f6f5;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+}
+
+.resource-list a {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0d0d0d;
+}
+
 /* Form styles */
 .form-group {
   margin-bottom: 16px;
@@ -245,28 +298,13 @@ label {
   margin-bottom: 6px;
 }
 
-input, textarea {
+input, textarea, select {
   width: 100%;
   padding: 10px;
   border: 1px solid #bbbbbb;
   border-radius: 6px;
   font-family: inherit;
   font-size: 16px;
-}
-
-.btn-dark {
-  background-color: #0d0d0d;
-  color: #ffffff;
-  padding: 12px 26px;
-  border: none;
-  border-radius: 25px;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.btn-dark:hover {
-  background-color: #333333;
 }
 
 .error-msg {
@@ -292,6 +330,11 @@ footer {
   padding: 25px 20px;
   font-size: 14px;
   color: #444444;
+}
+
+footer a {
+  color: #0d0d0d;
+  font-weight: bold;
 }
 
 @media (max-width: 650px) {
