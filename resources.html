@@ -3,14 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="External references and tools for learning HTML, CSS, and web accessibility.">
-  <title>Resources - Web Design Guide</title>
+  <meta name="description" content="Trusted networking standards, speed testing tools, and PC setup references for home network guides.">
+  <title>Resources - NetSetup Guide</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header>
-    <a href="index.html" class="logo">LOGO/BRAND</a>
+    <a href="index.html" class="logo">
+      <img src="netsetup-logo.svg" alt="NetSetup Guide home network and PC setup logo">
+      <span>NetSetup Guide</span>
+    </a>
     <nav>
       <ul>
         <li class="divider"><a href="index.html">HOME</a></li>
@@ -23,26 +26,56 @@
 
   <main>
     <section class="main-banner">
-      <h1>Helpful Resources</h1>
-      <p>Official documentation and testing tools for checking layout, accessibility, and valid HTML.</p>
+      <h1>Home Network &amp; PC Setup Resources</h1>
+      <p>Official standards and diagnostic references for checking connection speed, wireless standards, and wired setups.</p>
+      <a href="contact.html" class="btn-dark">Have a Setup Question? Contact Us</a>
     </section>
 
     <section class="section-gray">
       <div class="section-inner">
+        <h2 class="section-title">Trusted Networking &amp; Speed References</h2>
+
         <div class="subpage-box">
-          <h2 class="section-title">Reference Links</h2>
-          <ul>
-            <li><a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener">MDN Web Docs - Learn Web Development</a></li>
-            <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener">W3C Web Content Accessibility Guidelines (WCAG)</a></li>
-            <li><a href="https://validator.w3.org/" target="_blank" rel="noopener">W3C Markup Validation Service</a></li>
+          <ul class="resource-list">
+            <li>
+              <a href="https://speed.cloudflare.com/" target="_blank" rel="noopener">Cloudflare Speed Test</a>
+              <p>Measure download/upload throughput, latency, and jitter on your PC or Wi-Fi connection.</p>
+            </li>
+            <li>
+              <a href="https://www.wi-fi.org/discover-wi-fi" target="_blank" rel="noopener">Wi-Fi Alliance — Discover Wi-Fi</a>
+              <p>Learn about modern wireless generations, bands, and home Wi-Fi standards.</p>
+            </li>
+            <li>
+              <a href="https://www.ieee802.org/3/" target="_blank" rel="noopener">IEEE 802.3 Ethernet Working Group</a>
+              <p>Official standards reference behind wired Ethernet networking and physical link specifications.</p>
+            </li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-white">
+      <div class="section-inner">
+        <h2 class="section-title">Desk &amp; Cabling Reference</h2>
+
+        <div class="two-col">
+          <div class="two-col-left">
+            <div class="img-box">
+              <img src="pc-desk-cable-management.svg" alt="PC monitor and desk setup with organized cable routing and clean power management">
+            </div>
+          </div>
+
+          <div class="two-col-right">
+            <p>Pairing good diagnostics with neat physical cable routing makes it much easier to spot loose plugs or interference.</p>
+            <a href="topics.html" class="btn-dark">Compare Ethernet Cables</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Web Design Informational Guide | <a href="resources.html">External Resources</a></p>
+    <p>&copy; 2026 NetSetup Guide | <a href="resources.html">External Resources</a></p>
   </footer>
 
 </body>
