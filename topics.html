@@ -6,6 +6,73 @@
   <meta name="description" content="Compare Ethernet cable categories, Wi-Fi habits, and home PC setup troubleshooting steps.">
   <title>Topics - NetSetup Guide</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .cable-table-wrap {
+      overflow-x: auto;
+      margin-top: 10px;
+    }
+    .cable-table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .cable-table th {
+      background-color: #0d0d0d;
+      color: #ffffff;
+      padding: 14px 18px;
+      font-size: 15px;
+      text-align: left;
+    }
+    .cable-table td {
+      padding: 15px 18px;
+      border-bottom: 1px solid #e2e2e0;
+      font-size: 15px;
+      vertical-align: top;
+    }
+    .cable-table tr:last-child td {
+      border-bottom: none;
+    }
+    .chart-showcase {
+      max-width: 720px;
+      margin: 0 auto 36px auto;
+      background-color: #dde3ea;
+      border: 1px solid #c7ced6;
+      border-radius: 24px;
+      padding: 20px;
+    }
+    .chart-showcase img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 14px;
+    }
+    .steps-card {
+      max-width: 720px;
+      margin: 0 auto;
+      background-color: #f7f7f6;
+      border: 1px solid #dcdcd9;
+      border-radius: 16px;
+      padding: 28px 32px 34px 32px;
+    }
+    .steps-card p {
+      font-size: 17px;
+      margin-bottom: 16px;
+    }
+    .steps-card ul {
+      margin-left: 22px;
+      margin-bottom: 28px;
+    }
+    .steps-card li {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .button-spacer {
+      margin-top: 8px;
+      margin-bottom: 12px;
+    }
+  </style>
 </head>
 <body>
 
@@ -36,32 +103,34 @@
         <h2 class="section-title">Ethernet Cable Comparison &amp; Specs</h2>
 
         <div class="subpage-box">
-          <table>
-            <thead>
-              <tr>
-                <th>Cable Category</th>
-                <th>Speed &amp; Reach</th>
-                <th>Best Home Network Use</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Cat 5e</td>
-                <td>Up to 1 Gbps at 100m</td>
-                <td>Everyday home internet and older routers</td>
-              </tr>
-              <tr>
-                <td>Cat 6</td>
-                <td>Up to 10 Gbps (up to ~55m)</td>
-                <td>Desktop PCs, gaming setups, and local transfers</td>
-              </tr>
-              <tr>
-                <td>Cat 6a</td>
-                <td>Up to 10 Gbps at 100m (shielded)</td>
-                <td>Longer runs and areas with electrical interference</td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="cable-table-wrap">
+            <table class="cable-table">
+              <thead>
+                <tr>
+                  <th>Cable Category</th>
+                  <th>Speed &amp; Reach</th>
+                  <th>Best Home Network Use</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Cat 5e</strong></td>
+                  <td>Up to 1 Gbps at 100m</td>
+                  <td>Everyday home internet browsing and older routers</td>
+                </tr>
+                <tr>
+                  <td><strong>Cat 6</strong></td>
+                  <td>Up to 10 Gbps (up to ~55m)</td>
+                  <td>Desktop PCs, low-latency gaming, and local file transfers</td>
+                </tr>
+                <tr>
+                  <td><strong>Cat 6a</strong></td>
+                  <td>Up to 10 Gbps at 100m (shielded)</td>
+                  <td>Longer cable runs and rooms with electrical interference</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
@@ -70,20 +139,18 @@
       <div class="section-inner">
         <h2 class="section-title">Home Network Troubleshooting Steps</h2>
 
-        <div class="two-col">
-          <div class="two-col-left">
-            <div class="img-box">
-              <img src="ethernet-vs-wifi-speed-chart.svg" alt="Comparison chart showing wired Cat 6a Ethernet stability versus Wi-Fi 6 and 6E wireless connections">
-            </div>
-          </div>
+        <div class="chart-showcase">
+          <img src="ethernet-vs-wifi-speed-chart.svg" alt="Comparison chart showing wired Cat 6a Ethernet stability versus Wi-Fi 6 and 6E wireless connections">
+        </div>
 
-          <div class="two-col-right">
-            <p>When speeds drop or latency spikes on your PC, check these basics before buying new hardware.</p>
-            <ul>
-              <li>Test a wired Ethernet cable to separate Wi-Fi interference from ISP issues</li>
-              <li>Power-cycle the modem first, let lights settle, then restart the router</li>
-              <li>Inspect RJ45 clips and sharp cable bends behind your PC desk</li>
-            </ul>
+        <div class="steps-card">
+          <p>When speeds drop or latency spikes on your PC, check these basics before buying new hardware.</p>
+          <ul>
+            <li>Test a wired Ethernet cable to separate Wi-Fi interference from ISP issues</li>
+            <li>Power-cycle the modem first, let lights settle, then restart the router</li>
+            <li>Inspect RJ45 clips and sharp cable bends behind your PC desk</li>
+          </ul>
+          <div class="button-spacer">
             <a href="resources.html" class="btn-dark">View Networking Resources</a>
           </div>
         </div>
