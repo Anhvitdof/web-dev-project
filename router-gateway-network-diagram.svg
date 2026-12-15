@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#dbeafe" />
+  <rect x="45" y="75" width="90" height="70" rx="10" fill="#1e3a8a" />
+  <text x="90" y="114" fill="#ffffff" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle">Modem</text>
+  <line x1="135" y1="110" x2="185" y2="110" stroke="#0d0d0d" stroke-width="4" />
+  <rect x="185" y="75" width="90" height="70" rx="10" fill="#0d0d0d" />
+  <line x1="210" y1="75" x2="205" y2="45" stroke="#0d0d0d" stroke-width="4" stroke-linecap="round" />
+  <line x1="250" y1="75" x2="255" y2="45" stroke="#0d0d0d" stroke-width="4" stroke-linecap="round" />
+  <text x="230" y="114" fill="#ffffff" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle">Router</text>
+  <line x1="275" y1="110" x2="315" y2="110" stroke="#16a34a" stroke-width="4" />
+  <rect x="315" y="82" width="55" height="56" rx="8" fill="#16a34a" />
+  <text x="342" y="114" fill="#ffffff" font-family="Arial" font-size="13" font-weight="bold" text-anchor="middle">PC</text>
+</svg>
