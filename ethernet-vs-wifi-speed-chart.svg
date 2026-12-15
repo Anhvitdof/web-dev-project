@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#dcfce7" />
+  <text x="200" y="38" fill="#0d0d0d" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle">Connection Stability Comparison</text>
+  <text x="45" y="88" fill="#111111" font-family="Arial" font-size="14" font-weight="bold">Wired Cat 6a</text>
+  <rect x="45" y="98" width="310" height="24" rx="6" fill="#15803d" />
+  <text x="45" y="154" fill="#111111" font-family="Arial" font-size="14" font-weight="bold">Wi-Fi 6 / 6E</text>
+  <rect x="45" y="164" width="235" height="24" rx="6" fill="#2563eb" />
+</svg>
